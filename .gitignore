@@ -1,0 +1,14 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Project runtime files
+hads.db
+*.log
+
+# OS/editor junk
+.DS_Store
+.vscode/
+.idea/

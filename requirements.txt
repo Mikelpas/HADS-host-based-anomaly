@@ -1,0 +1,4 @@
+psutil
+watchdog
+rich
+requests
