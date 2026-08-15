@@ -59,8 +59,8 @@ false positives.
 sudo apt update
 sudo apt install -y python3 python3-pip python3-venv auditd audispd-plugins inotify-tools
 
-git clone git@github.com:<your-username>/hads.git
-cd hads
+git clone https://github.com/Mikelpas/HADS-host-based-anomaly.git
+cd HADS-host-based-anomaly
 
 python3 -m venv venv
 source venv/bin/activate
